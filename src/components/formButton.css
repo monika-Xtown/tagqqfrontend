@@ -1,0 +1,134 @@
+.skip{
+    background-color: rgb(232, 168, 245);
+    height: 2rem;
+    width: 7ch;
+    align-self: flex-end;
+    border-radius: 10px;
+    
+
+}
+
+.skip:hover{
+    background-color: rgb(232, 168, 245);
+    cursor: pointer;
+    transform: scale(1.05);
+    transition: all 0.3s ease-in-out;
+}
+.verify{
+    background-color: rgb(129, 157, 247);
+    height: 2rem;
+    width: 18ch;
+    align-self: flex-end;
+    border-radius: 10px;
+
+}
+
+.send:hover{
+    background-color: rgb(232, 168, 245);
+    cursor: pointer;
+    transform: scale(1.05);
+    transition: all 0.3s ease-in-out;
+}
+
+.verify:hover{
+    background-color: rgb(129, 157, 247);
+    cursor: pointer;
+    transform: scale(1.05);
+    transition: all 0.3s ease-in-out;
+}
+.send{
+    background-color: rgb(232, 168, 245);
+    height: 2rem;
+    width: 15ch;
+    align-self: flex-end;
+    border-radius: 10px;
+}
+
+.card{
+
+    border: 1px solid black;
+    min-height: fit-content;
+    min-width: 400px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+    box-shadow: 8px 7px 10px rgba(0,1,1,1.1);
+    border-radius: 20px;
+}
+
+.name{
+    border-top: none;
+    border-right: none;
+    border-left: none;
+    border-radius: 1px;
+}
+
+.name:focus{
+  outline: none;
+  
+}
+
+.name:hover{
+  outline: none;
+  
+}
+
+.mobile{
+    border-top: none;
+    border-right: none;
+    border-left: none;
+    border-radius: 1px;
+}
+
+.mobile:focus{
+  outline: none;
+  
+}
+
+.mobile:hover{
+  outline: none;
+  
+}
+
+
+.otp{
+    border-top: none;
+    border-right: none;
+    border-left: none;
+    border-radius: 1px;
+}
+
+.otp:focus{
+  outline: none;
+  
+}
+
+.otp:hover{
+  outline: none;
+  
+}
+
+
+.city{
+    border-top: none;
+    border-right: none;
+    border-left: none;
+    border-radius: 1px;
+}
+
+.city:focus{
+  outline: none;
+  
+}
+
+.city:hover{
+  outline: none;
+  
+}
+
+
+
+
+
+

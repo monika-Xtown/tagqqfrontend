@@ -1,0 +1,311 @@
+@import "tailwindcss";
+/* @import url('https://unpkg.com/leaflet/dist/leaflet.css'); */
+
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --gradient-top: #5079ff;
+    --gradient-bottom: #e75dfa;
+    --gradient-bg: linear-gradient(
+      to bottom,
+      var(--gradient-top),
+      var(--gradient-bottom)
+    );
+    --primary-color: black;
+    --secondary-color: #5a43d6;
+  }
+}
+/* For Chrome, Safari and Opera */
+.custom-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+/* For IE, Edge and Firefox */
+.custom-scroll {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;     /* Firefox */
+}
+
+:root {
+  --gradient-top: #5079ff;
+  --gradient-bottom: #e75dfa;
+  --gradient-bg: linear-gradient(
+    to bottom,
+    var(--gradient-top),
+    var(--gradient-bottom)
+  );
+  --primary-color: black;
+  --secondary-color: #5a43d6;
+  --content-color: #f3f4f6;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* sidebar css */
+.ant-menu-item-selected > .ant-menu-title-content,
+.ant-menu-item-selected {
+  color: var(--secondary-color) !important;
+}
+
+.ant-input-affix-wrapper {
+  background: rgba(255, 255, 255, 0.5) !important;
+  border-color: rgba(255, 255, 255, 0.2) !important;
+}
+
+.ant-input-affix-wrapper:hover,
+.ant-input-affix-wrapper:focus {
+  border-color: var(--primary-color) !important;
+  box-shadow: 0 0 0 2px rgba(37, 177, 160, 0.1) !important;
+}
+
+/* .ant-menu-title-content {
+  color: #9628dd !important;
+}
+.ant-menu-item-icon {
+  color: #9628dd!important;
+} */
+
+.ant-btn-primary {
+  background: white !important;
+  color: var(--primary-color) !important;
+  border: 1px solid rgba(2, 126, 111, 0.2) !important;
+}
+
+.ant-btn-primary:hover {
+  background: #f9fafb !important;
+  color: var(--primary-color-dark) !important;
+  border-color: var(--primary-color) !important;
+}
+
+.ant-btn-primary[ant-click-animating-without-extra-node]:after {
+  border-color: var(--primary-color) !important;
+}
+.ant-card {
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+.custom-select .ant-select-selector:hover {
+  border-color: #00a76f !important;
+}
+
+.custom-select .ant-select-selector:focus,
+.custom-select .ant-select-focused .ant-select-selector {
+  border-color: #00a76f !important;
+  box-shadow: none !important;
+}
+
+.custom-select-dropdown {
+  border-radius: 12px !important;
+  padding: 8px !important;
+}
+
+.custom-select-dropdown .ant-select-item {
+  border-radius: 8px !important;
+  padding: 8px 16px !important;
+}
+
+.custom-select-dropdown .ant-select-item-option-selected {
+  background-color: #e8f7f3 !important;
+  color: #00a76f !important;
+}
+
+.custom-select .ant-select-selector {
+  border-radius: 9999px !important;
+  border: 1px solid #3b947f !important;
+  height: 30px !important;
+  padding: 0 14px !important;
+  display: flex !important;
+  align-items: center !important;
+  font-size: small !important;
+}
+
+.custom-select .ant-select-arrow {
+  color: #00a76f !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+
+.custom-select:hover .ant-select-selector {
+  border-color: #00a76f !important;
+}
+
+.custom-select.ant-select-focused .ant-select-selector {
+  box-shadow: none !important;
+  border-color: #00a76f !important;
+}
+
+.ant-form-item-has-success .ant-input,
+.ant-form-item-has-success .ant-input-password,
+.ant-form-item-has-success .ant-select-selector {
+  border-color: #52c41a !important;
+}
+
+.ant-form-item-has-success .ant-form-item-children-icon {
+  color: #52c41a !important;
+}
+
+/* Override Ant Design input styles */
+.ant-input-affix-wrapper {
+  border: 1px solid lightgray !important;
+}
+
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  #printable-qr,
+  #printable-qr * {
+    visibility: visible;
+  }
+  #printable-qr {
+    position: fixed;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+  }
+}
+
+/* For this css is an qr code tab css  */
+.modern-tabs .ant-tabs-nav {
+  margin-bottom: 24px;
+}
+.modern-tabs .ant-tabs-nav::before {
+  border-bottom: 2px solid #f0f0f0;
+}
+.modern-tabs .ant-tabs-tab {
+  padding: 12px 24px;
+  margin: 0 12px;
+  transition: all 0.3s ease;
+  position: relative;
+  font-weight: 500;
+  color: #666;
+}
+.modern-tabs .ant-tabs-tab:first-child {
+  margin-left: 0;
+}
+/* .modern-tabs .ant-tabs-tab-active {
+  color: #00a76f !important;
+} */
+.modern-tabs .ant-tabs-tab-active .ant-tabs-tab-btn {
+  color: #5a43d6 !important;
+  font-weight: 600;
+}
+.modern-tabs .ant-tabs-tab-btn {
+  transition: all 0.3s ease;
+}
+.modern-tabs .ant-tabs-tab:hover .ant-tabs-tab-btn {
+  transform: translateY(-1px);
+  color: #5a43d6 !important;
+}
+.modern-tabs .ant-tabs-ink-bar {
+  background-color: #5a43d6 !important;
+}
+
+.modern-tabs .ant-tabs-ink-bar {
+  /* background: #00a76f; */
+  height: 3px;
+  border-radius: 3px;
+  transition: all 0.3s cubic-bezier(0.645, 0.045, 0.355, 1);
+}
+.modern-tabs .ant-tabs-content {
+  background: white;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+.modern-tabs .ant-tabs-nav-list {
+  border-bottom: none;
+  gap: 8px;
+}
+.modern-tabs .ant-tabs-tab::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: 0;
+  height: 3px;
+  background: #5a43d6 !important;
+  transition: all 0.3s ease;
+  transform: translateX(-50%);
+  border-radius: 3px;
+}
+.modern-tabs .ant-tabs-tab-active::after {
+  width: 100%;
+}
+
+/* for qr code download css  */
+.ant-table {
+  --tw-shadow: 0 1px 3px 0 rgb(0 0 0 / 0.1);
+  --tw-shadow-colored: 0 1px 3px 0 var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000),
+    var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+}
+
+.ant-table-thead > tr > th {
+  font-weight: 600 !important;
+}
+
+.ant-table-tbody > tr:hover > td {
+  background-color: #f5f5f5 !important;
+}
+
+/* Animate connector line between steps */
+.custom-step-progress
+  .ant-steps-item-process
+  .ant-steps-item-container::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 0;
+  height: 2px;
+  width: 100%;
+  background: linear-gradient(to right, #1890ff, #e6f7ff);
+  background-size: 200% 100%;
+  background-position: 100% 0;
+  animation: fillLine 2s linear forwards;
+  z-index: -1;
+  transform: translateY(-50%);
+}
+
+@keyframes fillLine {
+  0% {
+    background-position: 100% 0;
+  }
+  100% {
+    background-position: 0 0;
+  }
+}
+
+.custom-whatsapp-modal .ant-modal-content {
+  border-radius: 1rem;
+  padding: 2rem;
+  background: #fdfdfd;
+}
+
+.ant-btn.ant-btn-circle.ant-btn {
+  border: none;
+  background-color: none;
+}
+
+.ant-btn.ant-btn-icon-only {
+  border: none;
+  background-color: none !important;
+}
+
+/* for the css forn resposnsive for the user report page  */
+
+@media (max-width: 576px) {
+  .ant-picker,
+  .ant-select,
+  .ant-input {
+    width: 100% !important;
+  }
+}
